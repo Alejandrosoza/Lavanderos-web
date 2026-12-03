@@ -17,13 +17,13 @@ const SOCIAL = {
     en: {
       sending: "Sending…",
       ok: "Thank you! Your request has been sent. We will contact you within 1 business day.",
-      err: "Sorry, something went wrong. Please call us at (867) 334-3929 or email admin@lavanderosjanitorial.ca.",
+      err: "Sorry, something went wrong. Please call us at (867) 334-3924 or email admin@lavanderosjanitorial.ca.",
       invalid: "Please complete all required fields."
     },
     fr: {
       sending: "Envoi en cours…",
       ok: "Merci! Votre demande a été envoyée. Nous vous contacterons d’ici 1 jour ouvrable.",
-      err: "Désolé, une erreur s’est produite. Appelez-nous au (867) 334-3929 ou écrivez à admin@lavanderosjanitorial.ca.",
+      err: "Désolé, une erreur s’est produite. Appelez-nous au (867) 334-3924 ou écrivez à admin@lavanderosjanitorial.ca.",
       invalid: "Veuillez remplir tous les champs obligatoires."
     }
   }[lang];

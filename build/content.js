@@ -3,8 +3,8 @@
 
 const BIZ = {
   name: "Lavanderos Janitorial",
-  phone: "(867) 334-3929",
-  phoneHref: "+18673343929",
+  phone: "(867) 334-3924",
+  phoneHref: "+18673343924",
   email: "admin@lavanderosjanitorial.ca",
   domain: "https://lavanderosjanitorial.ca",
   since: 2001
